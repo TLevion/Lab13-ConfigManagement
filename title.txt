@@ -1,1 +1,2 @@
-Welcome to the Admin Portal
+Welcome to the Student Portal
+
